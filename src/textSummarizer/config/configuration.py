@@ -27,3 +27,12 @@ class ConfigurationManager:
             STATUS_FILE = config.STATUS_FILE,
             REQUIRED_FILES = config.REQUIRED_FILES
         )
+    
+    def getDataTransformationConfiguration(self):
+        config = self.config.data_transformation
+
+        return DataTransformationConfiguration(
+            root_dir =  config.root_dir,
+            inputData =  config.inputData,
+            TokenizerName = config.TokenizerName
+        )

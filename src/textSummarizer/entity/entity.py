@@ -14,3 +14,9 @@ class DataValidationConfiguration:
     inputData: Path
     STATUS_FILE: str
     REQUIRED_FILES: str
+
+@dataclass(frozen=True)
+class DataTransformationConfiguration:
+    root_dir: Path
+    inputData: Path
+    TokenizerName: Path

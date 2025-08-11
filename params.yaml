@@ -1,1 +1,10 @@
-key:value
+TrainingArguments:
+  num_train_epochs: 1
+  warmup_steps: 340
+  per_device_train_batch_size: 1
+  weight_decay: 0.02
+  logging_steps: 10
+  evaluation_strategy: steps
+  eval_steps: 340
+  save_steps: 1e6
+  gradient_accumulation_steps: 14

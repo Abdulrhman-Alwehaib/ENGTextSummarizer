@@ -1,10 +1,13 @@
 from textSummarizer.components.dataIngestion import DataIngestion
 from textSummarizer.config.configuration import ConfigurationManager
-from textSummarizer.loggining.logger import loggerInstance
 
 
 def runDataIngestion():
-    configManager = ConfigurationManager()
-    dataIngestionConfig = configManager.getDataIngestionConfig()
-    dataIngestionObj = DataIngestion(dataIngestionConfig)
-    dataIngestionObj.run()
+    try:
+
+        configManager = ConfigurationManager()
+        dataIngestionConfig = configManager.getDataIngestionConfig()
+        dataIngestionObj = DataIngestion(dataIngestionConfig)
+        dataIngestionObj.run()
+    except Exception as e:
+        raise e
